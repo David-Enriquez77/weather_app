@@ -68,14 +68,15 @@ body {
 
 .weather {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 3fr;
     border-radius: 8px;
-    gap: 4rem;
+    gap: 2rem;
 }
 
 .rain {
     display: flex;
     border-radius: 8px;
+    font-size: 0.88rem;
 }
 
 .weather-info {

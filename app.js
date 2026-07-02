@@ -75,11 +75,7 @@ function showWeather(weather, city) {
         const icon = document.createElement("i");
         icon.className = "fa-solid fa-droplet";
 
-        li.append(
-            `${time.slice(11)} - `,
-            icon,
-            ` ${weather.precipitation[index]}%`,
-        );
+        li.append(`${time.slice(11)} - ${weather.precipitation[index]}%`, icon);
         ul.appendChild(li);
     });
     rainContainer.appendChild(ul);
