@@ -72,8 +72,14 @@ function showWeather(weather, city) {
     const ul = document.createElement("ul");
     weather.times.slice(0, 13).forEach((time, index) => {
         const li = document.createElement("li");
+        const icon = document.createElement("i");
+        icon.className = "fa-solid fa-droplet";
 
-        li.textContent = `${time.slice(11)} - ${weather.precipitation[index]}%`;
+        li.append(
+            `${time.slice(11)} - `,
+            icon,
+            ` ${weather.precipitation[index]}%`,
+        );
         ul.appendChild(li);
     });
     rainContainer.appendChild(ul);
